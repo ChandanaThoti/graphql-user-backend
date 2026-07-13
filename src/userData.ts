@@ -1,0 +1,26 @@
+export const users=[
+    {
+        id:1,
+        name:"Chandana",
+        email:"chandana@example.com",
+        contact:"6785786950"
+    },
+    {
+        id:2,
+        name:"Nidhi",
+        email:"nidhi@example.com",
+        contact:"9876543210"
+    },
+    {
+        id:3,
+        name:"Arjun",
+        email:"arjun@example.com",
+        contact:"8786786990"
+    },
+    {
+        id:4,
+        name:"Aditya",
+        email:"aditya@example.com",
+        contact:"7654321098"
+    }
+];
