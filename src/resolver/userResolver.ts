@@ -2,8 +2,8 @@ import createUser from "../service/createUser";
 import getUser from "../service/getUser";
 
 const resolvers = {
-  getUser: (args:any) => getUser(args.id),
-  createUser: (args:any) => {
+  getUser: (args:{id:number}) => getUser(args.id),
+  createUser: (args:{id:number,name:string,email:string,contact:string}) => {
     const { id, name, email, contact } = args;
     return createUser(id, name, email, contact);
   }
